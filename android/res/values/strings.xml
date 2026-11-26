@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SpaceBuds Z</string>
+    <string name="sync_channel_name">Earbuds Volume Sync</string>
+    <string name="sync_channel_desc">Mirrors phone volume buttons to SpaceBuds Z internal volume</string>
+</resources>

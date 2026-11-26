@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_obsidian">#0A0C0F</color>
+    <color name="surface_dark">#12161D</color>
+    <color name="accent_volt">#C2FF2E</color>
+    <color name="ic_launcher_background">#0A0C0F</color>
+</resources>

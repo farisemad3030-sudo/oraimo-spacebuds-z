@@ -1,0 +1,24 @@
+# Python bytecode & packaging
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+.venv/
+venv/
+
+# Android build intermediates & private signing keystores (NEVER commit keystores!)
+android/build/
+android/*.jks
+android/*.keystore
+dist/android/*.idsig
+
+# Keep the zipped Windows release in git, ignore raw unzipped .exe and local build temps
+dist/windows/*.exe
+windows/*.exe
+windows/web/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.log
